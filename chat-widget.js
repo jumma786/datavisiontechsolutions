@@ -26,6 +26,9 @@
 
   // Intent rules — first match wins, so list specific intents before general ones.
   var RULES = [
+    { k: ["tyre", "tyres", "tires", "rubber"],
+      a: 'Yes, we are buying <b>baled waste tyres</b> in the UK now, and we supply approved importers in India. '
+        + 'Send your location, tyre type (car or truck) and quantity for a price. ' + CONTACT },
     { k: ["price", "prices", "rate", "rates", "how much", "per kg", "per tonne", "per ton", "cost", "value", "worth", "quote", "quotation"],
       a: QUOTE },
     { k: ["aluminium", "aluminum", "alloy", "extrusion", "ubc", "taint", "tabor", "litho", "wheels"],
@@ -87,7 +90,7 @@
     { k: ["contact", "phone", "number", "whatsapp", "email", "call", "reach", "get in touch", "speak"],
       a: CONTACT },
     { k: ["who are you", "about", "company", "what is data vision", "tell me about"],
-      a: 'Data Vision Tech Solutions is a licensed UK scrap metal buyer and exporter, focused on aluminium. We source ferrous &amp; non-ferrous metal across the UK and supply processed, export-ready material to industrial buyers worldwide.' },
+      a: 'Data Vision Tech Solutions is a UK scrap metal buyer and exporter, focused on aluminium. We source ferrous &amp; non-ferrous metal across the UK and supply processed, export-ready material to industrial buyers worldwide.' },
     { k: ["thanks", "thank you", "cheers", "ta ", "great", "perfect", "ok thanks"],
       a: 'You’re welcome! Anything else I can help with? For a firm quote, ' + CONTACT },
     { k: ["hi", "hello", "hey", "good morning", "good afternoon", "good evening", "hiya"],

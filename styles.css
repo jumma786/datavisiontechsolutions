@@ -225,3 +225,16 @@ section{padding:78px 0;}
 .menu .dd:hover .dd-menu{display:block;}
 .menu .dd-menu a{display:block;padding:9px 16px;text-transform:none;letter-spacing:0;font-size:0.82rem;}
 @media(max-width:920px){.menu .dd-menu{position:static;background:none;box-shadow:none;border:none;padding:4px 0 0 14px;}.menu.open .dd-menu{display:block;}.menu .dd>span{display:block;}}
+
+/* WASTE TYRES */
+.tyres{padding-bottom:0;}
+.tyres .wrap{padding-bottom:78px;}
+.tyres img{height:auto;}
+.tyre-who{margin:0 0 28px;border-top:1px solid rgba(255,255,255,0.18);}
+.tyre-who>div{padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.18);}
+.tyre-who dt{font-family:'Playfair Display',Georgia,serif;font-size:1.25rem;font-weight:700;color:#fff;}
+.tyre-who dd{color:rgba(255,255,255,0.8);}
+.tyre-note{margin-top:22px;font-size:0.92rem;color:rgba(255,255,255,0.8);}
+.tyre-note a{color:var(--rust-l);font-weight:600;overflow-wrap:anywhere;}
+.footer .cols>*{min-width:0;}
+.footer li a{overflow-wrap:anywhere;}
