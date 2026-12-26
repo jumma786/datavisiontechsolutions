@@ -1,9 +1,9 @@
-/* Data Vision Tech Solutions — shared styles · Cream & Black Industrial Editorial */
+/* Data Vision Tech Solutions — shared styles · Green Industrial Editorial */
 *{margin:0;padding:0;box-sizing:border-box;}
 :root{
-  --bg:#ffffff;--cream:#f3ede1;--cream-2:#f8f4ec;--ink:#1a1c1f;--ink2:#26282c;
-  --rust:#b4601c;--rust-d:#8f4a12;--rust-l:#d98a44;
-  --text:#1d1d1b;--text-l:#5c594f;--muted:#908a7c;--border:#e4ddcf;
+  --bg:#ffffff;--cream:#e8f1ea;--cream-2:#f3f8f4;--ink:#10231a;--ink2:#183226;
+  --rust:#1f7a45;--rust-d:#155c33;--rust-l:#62c48b;
+  --text:#17201b;--text-l:#4c5a51;--muted:#64736a;--border:#d3e2d7;
   --radius:6px;--radius-lg:14px;--tr:.32s cubic-bezier(.2,.7,.3,1);--maxw:1180px;
 }
 html{scroll-behavior:smooth;}
@@ -22,7 +22,7 @@ h1,h2,h3,h4,.serif{font-family:'Playfair Display',Georgia,serif;}
 .btn-cream{background:var(--cream);border-color:var(--cream);color:var(--ink);}
 .btn-cream:hover{background:#fff;border-color:#fff;}
 /* TOP BAR */
-.topbar{background:var(--ink);color:#c9c3b6;font-size:0.82rem;}
+.topbar{background:var(--ink);color:#bccdc2;font-size:0.82rem;}
 .topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:38px;flex-wrap:wrap;gap:6px;}
 .topbar a{color:#fff;font-weight:600;}
 .topbar .tb-r{display:flex;gap:18px;align-items:center;}
@@ -41,10 +41,10 @@ h1,h2,h3,h4,.serif{font-family:'Playfair Display',Georgia,serif;}
 /* HERO (home) */
 .hero{position:relative;background:var(--ink);color:#fff;overflow:hidden;}
 .hero-bg{position:absolute;inset:0;background:url('images/operations-1.jpg') center/cover no-repeat;opacity:0.26;}
-.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,rgba(20,21,24,0.96) 35%,rgba(20,21,24,0.45) 100%);}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,rgba(12,28,20,0.96) 35%,rgba(12,28,20,0.45) 100%);}
 .hero .wrap{position:relative;z-index:2;padding:88px 24px 96px;}
 .hero-inner{max-width:780px;}
-.kick{display:inline-flex;align-items:center;gap:10px;background:rgba(180,96,28,0.18);border:1px solid rgba(217,138,68,0.5);color:var(--rust-l);font-size:0.74rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;padding:7px 14px;border-radius:30px;margin-bottom:22px;}
+.kick{display:inline-flex;align-items:center;gap:10px;background:rgba(38,153,88,0.18);border:1px solid rgba(57,205,121,0.5);color:var(--rust-l);font-size:0.74rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;padding:7px 14px;border-radius:30px;margin-bottom:22px;}
 .hero h1{font-size:clamp(2.5rem,5.6vw,4.3rem);font-weight:700;line-height:1.02;margin-bottom:20px;}
 .hero h1 .g{color:var(--rust-l);font-style:italic;}
 .hero p{font-size:1.14rem;color:rgba(255,255,255,0.82);max-width:600px;margin-bottom:30px;}
@@ -56,7 +56,7 @@ h1,h2,h3,h4,.serif{font-family:'Playfair Display',Georgia,serif;}
 /* PAGE HERO (inner) */
 .page-hero{position:relative;background:var(--ink);color:#fff;overflow:hidden;}
 .page-hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0.22;}
-.page-hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,rgba(20,21,24,0.95),rgba(20,21,24,0.6));}
+.page-hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,rgba(12,28,20,0.95),rgba(12,28,20,0.6));}
 .page-hero .wrap{position:relative;z-index:2;padding:66px 24px;}
 .page-hero h1{font-size:clamp(2.1rem,4.4vw,3.2rem);font-weight:700;line-height:1.06;margin-bottom:12px;max-width:780px;}
 .page-hero p{color:rgba(255,255,255,0.82);font-size:1.08rem;max-width:640px;}
@@ -81,7 +81,7 @@ section{padding:78px 0;}
 .grid{display:grid;gap:22px;}
 .g2{grid-template-columns:repeat(2,1fr);}.g3{grid-template-columns:repeat(3,1fr);}.g4{grid-template-columns:repeat(4,1fr);}
 .card{background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;transition:all var(--tr);}
-.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px -20px rgba(26,28,31,0.35);border-color:var(--rust-l);}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px -20px rgba(12,28,20,0.35);border-color:var(--rust-l);}
 .card .ph{height:170px;background:var(--ink) center/cover no-repeat;}
 .card .body{padding:22px;}
 .card h3{font-size:1.35rem;font-weight:700;color:var(--ink);margin-bottom:7px;}
@@ -99,7 +99,7 @@ section{padding:78px 0;}
 .alu{background:var(--ink);color:#fff;border-radius:var(--radius-lg);overflow:hidden;}
 .alu-grid{display:grid;grid-template-columns:0.85fr 1.15fr;}
 .alu-img{background:url('images/grade-aluminium.jpg') center/cover;min-height:100%;position:relative;}
-.alu-img::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(20,21,24,0.55));}
+.alu-img::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(12,28,20,0.55));}
 .alu-body{padding:44px 40px;}
 .alu-body .tag{color:var(--rust-l);font-weight:700;letter-spacing:0.14em;text-transform:uppercase;font-size:0.76rem;}
 .alu-body h2{font-size:2.5rem;font-weight:700;margin:8px 0;color:#fff;}
@@ -110,7 +110,7 @@ section{padding:78px 0;}
 .alu-item span{font-size:0.84rem;color:rgba(255,255,255,0.74);line-height:1.5;}
 /* WHY */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;}
-.split img{border-radius:var(--radius-lg);box-shadow:0 22px 46px -24px rgba(26,28,31,0.5);}
+.split img{border-radius:var(--radius-lg);box-shadow:0 22px 46px -24px rgba(12,28,20,0.5);}
 .feat{display:flex;gap:15px;margin-bottom:22px;}
 .feat .ic{flex:none;width:46px;height:46px;border-radius:10px;background:var(--rust);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.3rem;}
 .feat h4{font-size:1.25rem;color:var(--ink);margin-bottom:2px;}
@@ -154,6 +154,7 @@ section{padding:78px 0;}
 .ph-note{margin-top:14px;font-size:0.8rem;color:var(--muted);font-style:italic;text-align:center;}
 /* CTA */
 .cta{background:var(--ink);border-radius:var(--radius-lg);padding:6px;}
+section.cta{border-radius:0;padding:64px 0;text-align:center;color:rgba(255,255,255,0.86);}section.cta h2{color:#fff;font-size:2rem;margin-bottom:10px;}section.cta p{max-width:620px;margin:0 auto 22px;}
 .cta-in{background:var(--rust);color:#fff;border-radius:10px;padding:48px;text-align:center;}
 .cta-in h2{font-size:2.3rem;font-weight:700;margin-bottom:10px;color:#fff;}
 .cta-in p{color:rgba(255,255,255,0.92);max-width:520px;margin:0 auto 24px;}
@@ -184,7 +185,7 @@ section{padding:78px 0;}
 .wa::before{content:'';position:absolute;inset:0;border-radius:50px;animation:pulse 2.2s infinite;}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,0.55);}70%{box-shadow:0 0 0 16px rgba(37,211,102,0);}100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}}
 /* MODAL */
-.modal-ov{position:fixed;inset:0;z-index:100;background:rgba(15,15,13,0.72);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:24px;}
+.modal-ov{position:fixed;inset:0;z-index:100;background:rgba(8,20,14,0.72);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:24px;}
 .modal-ov.show{display:flex;}
 .modal{background:#fff;border-radius:var(--radius-lg);max-width:560px;width:100%;overflow:hidden;position:relative;box-shadow:0 30px 70px -20px rgba(0,0,0,0.6);animation:pop .35s ease;}
 @keyframes pop{from{transform:scale(.92);opacity:0;}to{transform:scale(1);opacity:1;}}
@@ -211,7 +212,7 @@ section{padding:78px 0;}
 .form-field{display:flex;flex-direction:column;gap:5px;}
 .form-field label{font-size:0.8rem;font-weight:600;color:var(--ink);}
 .cform input,.cform select,.cform textarea{font-family:'Inter',sans-serif;font-size:0.95rem;padding:11px 13px;border:1px solid var(--border);border-radius:var(--radius);background:#fff;color:var(--text);width:100%;}
-.cform input:focus,.cform select:focus,.cform textarea:focus{outline:none;border-color:var(--rust);box-shadow:0 0 0 3px rgba(180,96,28,0.12);}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:none;border-color:var(--rust);box-shadow:0 0 0 3px rgba(38,153,88,0.12);}
 .cform textarea{min-height:120px;resize:vertical;}
 .cform .btn{justify-content:center;border:none;}
 .form-note{font-size:0.82rem;color:var(--muted);}

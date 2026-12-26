@@ -4,7 +4,7 @@
  * else to phone / WhatsApp / email. Always visible on load.
  */
 (function () {
-  var ACCENT = "#c8842e", DARK = "#0f1923";
+  var ACCENT = "#1f7a45", DARK = "#0f1923";
   var PHONE_DISPLAY = "+44 7442 001088";
   var ALT_PHONE_DISPLAY = "+44 7432 226497";
   var WA = "https://wa.me/447442001088";
@@ -113,7 +113,7 @@
 
   var css = ""
     + ".dv-chat-launch{position:fixed;right:20px;bottom:88px;z-index:95;width:56px;height:56px;border-radius:50%;background:" + ACCENT + ";border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,0.22);transition:transform .25s,box-shadow .25s;}"
-    + ".dv-chat-launch:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 10px 28px rgba(200,132,46,0.45);}"
+    + ".dv-chat-launch:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 10px 28px rgba(31,122,69,0.45);}"
     + ".dv-chat-launch svg{width:28px;height:28px;fill:#fff;}"
     + ".dv-chat-panel{position:fixed;right:20px;bottom:88px;z-index:96;width:370px;max-width:calc(100vw - 32px);height:540px;max-height:calc(100vh - 120px);background:#fff;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,0.28);display:none;flex-direction:column;overflow:hidden;font-family:'Inter',system-ui,sans-serif;}"
     + ".dv-chat-panel.open{display:flex;}"
@@ -129,8 +129,8 @@
     + ".dv-msg.bot a{color:" + ACCENT + ";font-weight:600;text-decoration:none;}"
     + ".dv-msg.bot a:hover{text-decoration:underline;}"
     + ".dv-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 12px;background:#f8f9fa;}"
-    + ".dv-chip{background:#fff;border:1px solid #e0d4c2;color:" + DARK + ";border-radius:999px;padding:6px 11px;font-size:0.76rem;cursor:pointer;font-family:inherit;transition:background .15s,border-color .15s;}"
-    + ".dv-chip:hover{background:#fdf6ec;border-color:" + ACCENT + ";}"
+    + ".dv-chip{background:#fff;border:1px solid #acd5be;color:" + DARK + ";border-radius:999px;padding:6px 11px;font-size:0.76rem;cursor:pointer;font-family:inherit;transition:background .15s,border-color .15s;}"
+    + ".dv-chip:hover{background:#cff3df;border-color:" + ACCENT + ";}"
     + ".dv-chat-form{display:flex;gap:8px;padding:12px;border-top:1px solid #e8e9ee;background:#fff;}"
     + ".dv-chat-form input{flex:1;border:1px solid #e8e9ee;border-radius:10px;padding:10px 12px;font-size:0.88rem;font-family:inherit;outline:none;}"
     + ".dv-chat-form input:focus{border-color:" + ACCENT + ";}"
