@@ -27,8 +27,8 @@
   // Intent rules — first match wins, so list specific intents before general ones.
   var RULES = [
     { k: ["tyre", "tyres", "tires", "rubber"],
-      a: 'Yes, we are buying <b>baled waste tyres</b> in the UK now, and we supply approved importers in India. '
-        + 'Send your location, tyre type (car or truck) and quantity for a price. ' + CONTACT },
+      a: 'Yes, we collect <b>scrap tyres</b> from local tyre shops, garages, MOT centres and recycling sites in Birmingham and the West Midlands. '
+        + 'For fees, send your postcode, tyre type and number of tyres on WhatsApp. We also buy baled tyres from UK yards. ' + CONTACT },
     { k: ["price", "prices", "rate", "rates", "how much", "per kg", "per tonne", "per ton", "cost", "value", "worth", "quote", "quotation"],
       a: QUOTE },
     { k: ["aluminium", "aluminum", "alloy", "extrusion", "ubc", "taint", "tabor", "litho", "wheels"],
