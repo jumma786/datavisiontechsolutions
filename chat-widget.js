@@ -90,11 +90,11 @@
     { k: ["contact", "phone", "number", "whatsapp", "email", "call", "reach", "get in touch", "speak"],
       a: CONTACT },
     { k: ["who are you", "about", "company", "what is data vision", "tell me about"],
-      a: 'Data Vision Tech Solutions is a UK scrap metal buyer and exporter, focused on aluminium. We source ferrous &amp; non-ferrous metal across the UK and supply processed, export-ready material to industrial buyers worldwide.' },
+      a: 'Data Vision Tech Solutions is a Birmingham scrap metal buyer, scrap tyre collector and exporter. We source ferrous &amp; non-ferrous metal across the UK and supply processed, export-ready material to industrial buyers worldwide.' },
     { k: ["thanks", "thank you", "cheers", "ta ", "great", "perfect", "ok thanks"],
       a: 'You’re welcome! Anything else I can help with? For a firm quote, ' + CONTACT },
     { k: ["hi", "hello", "hey", "good morning", "good afternoon", "good evening", "hiya"],
-      a: 'Hello! How can I help — selling scrap, aluminium grades, collection, or a quote?' }
+      a: 'Hello! How can I help — selling scrap metal, tyre collection, aluminium grades, collection, or a quote?' }
   ];
 
   var CHIPS = ["What do you buy?", "Get a quote", "Do you collect?", "How do I get paid?", "Contact details"];
@@ -196,7 +196,7 @@
     panel.classList.add("open");
     if (!greeted) {
       greeted = true;
-      addMsg("bot", "Hi! I’m the Data Vision assistant. I can help with what we buy, aluminium grades, collection across Birmingham &amp; the West Midlands, payment &amp; ID rules, or getting a quote. What can I help with?");
+      addMsg("bot", "Hi! I’m the Data Vision assistant. I can help with what we buy, scrap tyre collection, aluminium grades, metal collection across Birmingham &amp; the West Midlands, payment &amp; ID rules, or getting a quote. What can I help with?");
       renderChips();
     }
     setTimeout(function () { input.focus(); }, 50);
