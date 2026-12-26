@@ -314,3 +314,12 @@ section>.wrap>.sec-head+.gnav{justify-content:center;}
   .gdetail{padding:26px 0;gap:18px;}
   .footer .cols{gap:28px 20px;}.footer .cols>.about,.footer .cols>:last-child{grid-column:1/-1;}
 }
+
+/* tyre photos */
+.tyre-gal{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:16px;}
+.tyre-gal img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius-lg);display:block;aspect-ratio:3/2;}
+.tyre-gal img:first-child{grid-row:1/3;}
+.gal-note{text-align:center;font-size:0.86rem;color:var(--text-l);margin-top:16px;}
+.split>img[src$="jpg"]{width:100%;height:auto;}
+.art-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius-lg);margin:0 0 30px;display:block;}
+@media(max-width:720px){.tyre-gal{grid-template-columns:1fr 1fr;grid-template-rows:auto;}.tyre-gal img:first-child{grid-row:auto;grid-column:1/-1;}}

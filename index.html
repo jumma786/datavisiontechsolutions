@@ -70,7 +70,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2613">
+<link rel="stylesheet" href="styles.css?v=2614">
 <meta name="theme-color" content="#10231a">
 </head>
 <body>
@@ -135,11 +135,11 @@
     <div class="sec-head center reveal"><span class="tag">What We Do</span><h2>Scrap Metal &amp; Tyre Services</h2><p>From a single load to a full factory clearance: buying, collection, processing and export.</p></div>
     <div class="grid g3">
       <a class="card reveal" href="services.html#buying"><div class="ph" style="background-image:url('images/service-1.jpg')"></div><div class="body"><h3>Scrap Metal Buying</h3><p>Top, transparent prices for ferrous &amp; non-ferrous scrap from trade, industry and the public.</p></div></a>
-      <a class="card reveal" href="scrap-tyres.html"><div class="ph" style="background-image:url('images/tyre-collection.svg')"></div><div class="body"><h3>Scrap Tyre Collection</h3><p>Tyres collected from shops and garages. Baled tyres bought.</p></div></a>
+      <a class="card reveal" href="scrap-tyres.html"><div class="ph" style="background-image:url('images/tyres-pile.jpg')"></div><div class="body"><h3>Scrap Tyre Collection</h3><p>Tyres collected from shops and garages. Baled tyres bought.</p></div></a>
       <a class="card reveal" href="services.html#collection"><div class="ph" style="background-image:url('images/service-3.jpg')"></div><div class="body"><h3>Free Metal Collection</h3><p>Free collection across Birmingham &amp; the West Midlands for qualifying loads; UK-wide for bulk.</p></div></a>
       <a class="card reveal" href="services.html#clearance"><div class="ph" style="background-image:url('images/service-2.jpg')"></div><div class="body"><h3>Factory &amp; Plant Clearance</h3><p>Sites, plant and machinery cleared, from survey to the final weighbridge ticket.</p></div></a>
       <a class="card reveal" href="services.html#elv"><div class="ph" style="background-image:url('images/elv-scrap-car.jpg')"></div><div class="body"><h3>End-of-Life Vehicles</h3><p>Compliant ELV and vehicle salvage collection and processing.</p></div></a>
-      <a class="card reveal" href="services.html#processing"><div class="ph" style="background-image:url('images/service-6.jpg')"></div><div class="body"><h3>Baling &amp; Export</h3><p>Metal sorted and compacted, tyres baled, then exported to overseas buyers.</p></div></a>
+      <a class="card reveal" href="services.html#processing"><div class="ph" style="background-image:url('images/service-6.jpg')"></div><div class="body"><h3>Processing &amp; Export</h3><p>Metal sorted and compacted, baled tyres bought, then exported to overseas buyers.</p></div></a>
     </div>
   </div>
 </section>
@@ -149,7 +149,7 @@
   <div class="wrap">
     <div class="split">
       <div class="reveal">
-        <div class="sec-head" style="margin-bottom:24px"><h2>Scrap Tyres: Collected, Baled &amp; Exported</h2><p>We collect scrap tyres from local tyre shops, garages, MOT centres and recycling sites across Birmingham and the West Midlands. We bale them and export them where there is demand.</p></div>
+        <div class="sec-head" style="margin-bottom:24px"><h2>Scrap Tyres: Collection, Bales &amp; Export</h2><p>We collect scrap tyres from local tyre shops, garages, MOT centres and recycling sites across Birmingham and the West Midlands. We also buy baled tyres from UK yards and export them where there is demand.</p></div>
         <dl class="tyre-who">
           <div><dt>What we collect</dt><dd>Car, van and truck tyres. You get a waste transfer note with every collection. We are a registered upper-tier waste carrier, CBDU622654.</dd></div>
           <div><dt>Collection fees</dt><dd>Ask us on WhatsApp. Send your postcode, tyre type and number of tyres, and we will reply with the fee.</dd></div>
@@ -161,7 +161,7 @@
         </div>
         
       </div>
-      <img src="images/tyre-collection.svg" width="640" height="470" alt="Drawing of a van collecting scrap tyres from a tyre shop" class="reveal" style="box-shadow:none">
+      <img src="images/tyres-truck.jpg" width="1100" height="825" loading="lazy" alt="Rows of used truck tyres" class="reveal">
     </div>
   </div>
 </section>
@@ -198,7 +198,7 @@
       <div class="gcard reveal"><img src="images/grade-ferrous.jpg" alt="Ferrous metal scrap"><div class="gc"><h3>Ferrous</h3><p>Light iron, heavy plate and mixed steel from all sources.</p></div></div>
       <div class="gcard reveal"><img src="images/elv-scrap-car.jpg" alt="End of life vehicles"><div class="gc"><h3>End-of-Life Vehicles</h3><p>Cars, vans and vehicle salvage, collected and processed compliantly.</p></div></div>
       <div class="gcard reveal"><img src="images/grade-plant.jpg" alt="Plant and machinery"><div class="gc"><h3>Plant &amp; Machinery</h3><p>Redundant industrial plant and heavy machinery recovered for value.</p></div></div>
-      <div class="gcard reveal"><img src="images/tyre-collection.svg" alt="Drawing of a van collecting scrap tyres from a tyre shop"><div class="gc"><h3>Scrap Tyres</h3><p>Car, van and truck tyres, collected with a waste transfer note.</p></div></div>
+      <div class="gcard reveal"><img src="images/tyres-wall.jpg" alt="Used car tyres stacked in a wall"><div class="gc"><h3>Scrap Tyres</h3><p>Car, van and truck tyres, collected with a waste transfer note.</p></div></div>
     </div>
   </div>
 </section>
@@ -397,7 +397,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeRA();});
 document.querySelectorAll('.gcard').forEach(function(c){var h=(c.querySelector('h3')||{}).textContent||'';h=h.toLowerCase();var a=null;for(var k in map){if(h.indexOf(k)>-1){a=map[k];break;}}if(a){c.style.cursor='pointer';c.addEventListener('click',function(){window.location.href=a==='tyres'?'scrap-tyres.html':'what-we-buy.html#'+a;});}});
 })();
 </script>
-<script defer src="nav.js?v=2613"></script>
-<script defer src="chat-widget.js?v=2613"></script>
+<script defer src="nav.js?v=2614"></script>
+<script defer src="chat-widget.js?v=2614"></script>
 </body>
 </html>
