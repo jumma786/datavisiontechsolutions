@@ -70,7 +70,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2612">
 <meta name="theme-color" content="#10231a">
 </head>
 <body>
@@ -396,7 +396,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeRA();});
 document.querySelectorAll('.gcard').forEach(function(c){var h=(c.querySelector('h3')||{}).textContent||'';h=h.toLowerCase();var a=null;for(var k in map){if(h.indexOf(k)>-1){a=map[k];break;}}if(a){c.style.cursor='pointer';c.addEventListener('click',function(){window.location.href=a==='tyres'?'scrap-tyres.html':'what-we-buy.html#'+a;});}});
 })();
 </script>
-<script defer src="nav.js"></script>
-<script defer src="chat-widget.js"></script>
+<script defer src="nav.js?v=2612"></script>
+<script defer src="chat-widget.js?v=2612"></script>
 </body>
 </html>
