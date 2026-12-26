@@ -228,6 +228,7 @@ section.cta{border-radius:0;padding:64px 0;text-align:center;color:rgba(255,255,
 .tyre-who dt{font-family:'Playfair Display',Georgia,serif;font-size:1.25rem;font-weight:700;color:#fff;}
 .tyre-who dd{color:rgba(255,255,255,0.8);}
 .tyre-note{margin-top:22px;font-size:0.92rem;color:rgba(255,255,255,0.8);}
+.tyre-who a{color:var(--rust-l);font-weight:600;}
 .tyre-note a{color:var(--rust-l);font-weight:600;overflow-wrap:anywhere;}
 .footer .cols>*{min-width:0;}
 .footer li a{overflow-wrap:anywhere;}

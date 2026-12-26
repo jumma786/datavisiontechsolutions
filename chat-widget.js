@@ -28,7 +28,7 @@
   var RULES = [
     { k: ["tyre", "tyres", "tires", "rubber"],
       a: 'Yes, we collect <b>scrap tyres</b> from local tyre shops, garages, MOT centres and recycling sites in Birmingham and the West Midlands. '
-        + 'For fees, send your postcode, tyre type and number of tyres on WhatsApp. We also buy baled tyres from UK yards. ' + CONTACT },
+        + 'For fees, send your postcode, tyre type and number of tyres on WhatsApp. We bale and export tyres, and we buy baled tyres at a good price. For bales, send your location, quantity and photos. ' + CONTACT },
     { k: ["price", "prices", "rate", "rates", "how much", "per kg", "per tonne", "per ton", "cost", "value", "worth", "quote", "quotation"],
       a: QUOTE },
     { k: ["aluminium", "aluminum", "alloy", "extrusion", "ubc", "taint", "tabor", "litho", "wheels"],
