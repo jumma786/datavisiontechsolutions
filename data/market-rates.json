@@ -1,0 +1,330 @@
+{
+  "last_updated": "2026-12-30",
+  "pricing_note": "Indicative / Request Quote. No live market prices are published here.",
+  "incoterms_2020": [
+    {
+      "code": "EXW",
+      "name": "Ex Works",
+      "mode": "Any mode of transport",
+      "named_place_example": "EXW Supplier Yard, Birmingham, UK, Incoterms® 2020",
+      "main_freight": "Buyer",
+      "cargo_insurance": "No obligation on either party",
+      "export_clearance": "Buyer",
+      "import_clearance": "Buyer",
+      "risk_transfer": "Goods placed at the buyer's disposal, not loaded"
+    },
+    {
+      "code": "FCA",
+      "name": "Free Carrier",
+      "mode": "Any mode of transport",
+      "named_place_example": "FCA Birmingham, UK, Incoterms® 2020",
+      "main_freight": "Buyer",
+      "cargo_insurance": "No obligation on either party",
+      "export_clearance": "Seller",
+      "import_clearance": "Buyer",
+      "risk_transfer": "Loaded on the buyer's transport at the seller's premises, or handed to the buyer's carrier at another named place"
+    },
+    {
+      "code": "CPT",
+      "name": "Carriage Paid To",
+      "mode": "Any mode of transport",
+      "named_place_example": "CPT Nhava Sheva (JNPT), India, Incoterms® 2020",
+      "main_freight": "Seller",
+      "cargo_insurance": "No obligation on either party",
+      "export_clearance": "Seller",
+      "import_clearance": "Buyer",
+      "risk_transfer": "Handed to the first carrier"
+    },
+    {
+      "code": "CIP",
+      "name": "Carriage and Insurance Paid To",
+      "mode": "Any mode of transport",
+      "named_place_example": "CIP Mundra, India, Incoterms® 2020",
+      "main_freight": "Seller",
+      "cargo_insurance": "Seller, Institute Cargo Clauses (A)",
+      "export_clearance": "Seller",
+      "import_clearance": "Buyer",
+      "risk_transfer": "Handed to the first carrier"
+    },
+    {
+      "code": "DAP",
+      "name": "Delivered at Place",
+      "mode": "Any mode of transport",
+      "named_place_example": "DAP Buyer's Plant, Rajkot, India, Incoterms® 2020",
+      "main_freight": "Seller",
+      "cargo_insurance": "No obligation on either party. Seller carries the transit risk",
+      "export_clearance": "Seller",
+      "import_clearance": "Buyer",
+      "risk_transfer": "At the named place, ready for unloading"
+    },
+    {
+      "code": "DPU",
+      "name": "Delivered at Place Unloaded",
+      "mode": "Any mode of transport",
+      "named_place_example": "DPU Container Freight Station, Mundra, India, Incoterms® 2020",
+      "main_freight": "Seller",
+      "cargo_insurance": "No obligation on either party. Seller carries the transit risk",
+      "export_clearance": "Seller",
+      "import_clearance": "Buyer",
+      "risk_transfer": "At the named place, once unloaded"
+    },
+    {
+      "code": "DDP",
+      "name": "Delivered Duty Paid",
+      "mode": "Any mode of transport",
+      "named_place_example": "DDP Buyer's Plant, Jaipur, India, Incoterms® 2020",
+      "main_freight": "Seller",
+      "cargo_insurance": "No obligation on either party. Seller carries the transit risk",
+      "export_clearance": "Seller",
+      "import_clearance": "Seller, including duties",
+      "risk_transfer": "At the named place, ready for unloading"
+    },
+    {
+      "code": "FAS",
+      "name": "Free Alongside Ship",
+      "mode": "Sea and inland waterway",
+      "named_place_example": "FAS Southampton Port, UK, Incoterms® 2020",
+      "main_freight": "Buyer",
+      "cargo_insurance": "No obligation on either party",
+      "export_clearance": "Seller",
+      "import_clearance": "Buyer",
+      "risk_transfer": "Placed alongside the ship at the loading port"
+    },
+    {
+      "code": "FOB",
+      "name": "Free On Board",
+      "mode": "Sea and inland waterway",
+      "named_place_example": "FOB Felixstowe Port, UK, Incoterms® 2020",
+      "main_freight": "Buyer",
+      "cargo_insurance": "No obligation on either party",
+      "export_clearance": "Seller",
+      "import_clearance": "Buyer",
+      "risk_transfer": "On board the ship at the loading port"
+    },
+    {
+      "code": "CFR",
+      "name": "Cost and Freight",
+      "mode": "Sea and inland waterway",
+      "named_place_example": "CFR Pipavav Port, India, Incoterms® 2020",
+      "main_freight": "Seller",
+      "cargo_insurance": "No obligation on either party",
+      "export_clearance": "Seller",
+      "import_clearance": "Buyer",
+      "risk_transfer": "On board the ship at the loading port"
+    },
+    {
+      "code": "CIF",
+      "name": "Cost, Insurance and Freight",
+      "mode": "Sea and inland waterway",
+      "named_place_example": "CIF Mundra Port, India, Incoterms® 2020",
+      "main_freight": "Seller",
+      "cargo_insurance": "Seller, minimum Institute Cargo Clauses (C)",
+      "export_clearance": "Seller",
+      "import_clearance": "Buyer",
+      "risk_transfer": "On board the ship at the loading port"
+    }
+  ],
+  "commodities": [
+    {
+      "category": "Rubber & Tyres",
+      "grade": "Baled PCR Tyres (Car/Van)",
+      "default_packaging": "40ft HC",
+      "est_mt_per_40hc": "22-26",
+      "indicative_range": "Request quote",
+      "currency": "GBP",
+      "supported_terms": [
+        "FCA",
+        "CPT",
+        "CIP",
+        "FOB",
+        "CFR",
+        "CIF"
+      ],
+      "corridors": [
+        "UK to Mundra",
+        "UK to Nhava Sheva (JNPT)",
+        "UK to Pipavav",
+        "UK to Chennai"
+      ],
+      "availability_status": "On enquiry",
+      "notes": "India: authorised recyclers only. Not supplied for pyrolysis."
+    },
+    {
+      "category": "Rubber & Tyres",
+      "grade": "Baled TBR Tyres (Truck/Bus)",
+      "default_packaging": "40ft HC",
+      "est_mt_per_40hc": "22-26",
+      "indicative_range": "Request quote",
+      "currency": "GBP",
+      "supported_terms": [
+        "FCA",
+        "CPT",
+        "CIP",
+        "FOB",
+        "CFR",
+        "CIF"
+      ],
+      "corridors": [
+        "UK to Mundra",
+        "UK to Nhava Sheva (JNPT)",
+        "UK to Pipavav",
+        "UK to Chennai"
+      ],
+      "availability_status": "On enquiry",
+      "notes": "India: authorised recyclers only. Not supplied for pyrolysis."
+    },
+    {
+      "category": "Rubber & Tyres",
+      "grade": "3-Piece Tri-Baled Tyres",
+      "default_packaging": "40ft HC",
+      "est_mt_per_40hc": "22-26",
+      "indicative_range": "Request quote",
+      "currency": "GBP",
+      "supported_terms": [
+        "FCA",
+        "CPT",
+        "CIP",
+        "FOB",
+        "CFR",
+        "CIF"
+      ],
+      "corridors": [
+        "UK to Mundra",
+        "UK to Nhava Sheva (JNPT)",
+        "UK to Pipavav",
+        "UK to Chennai"
+      ],
+      "availability_status": "On enquiry",
+      "notes": "India: authorised recyclers only. Not supplied for pyrolysis."
+    },
+    {
+      "category": "Rubber & Tyres",
+      "grade": "Scrap Tyre Shreds / TDF",
+      "default_packaging": "40ft HC",
+      "est_mt_per_40hc": null,
+      "indicative_range": "Request quote",
+      "currency": "GBP",
+      "supported_terms": [
+        "FCA",
+        "CPT",
+        "CIP",
+        "FOB",
+        "CFR",
+        "CIF"
+      ],
+      "corridors": [
+        "UK to Mundra",
+        "UK to Nhava Sheva (JNPT)",
+        "UK to Pipavav",
+        "UK to Chennai"
+      ],
+      "availability_status": "On enquiry",
+      "notes": "India: quoted against the material and use named in your import permission. Not supplied for pyrolysis."
+    },
+    {
+      "category": "Rubber & Tyres",
+      "grade": "Crumb / Reclaim Feedstock",
+      "default_packaging": "40ft HC",
+      "est_mt_per_40hc": null,
+      "indicative_range": "Request quote",
+      "currency": "GBP",
+      "supported_terms": [
+        "FCA",
+        "CPT",
+        "CIP",
+        "FOB",
+        "CFR",
+        "CIF"
+      ],
+      "corridors": [
+        "UK to Mundra",
+        "UK to Nhava Sheva (JNPT)",
+        "UK to Pipavav",
+        "UK to Chennai"
+      ],
+      "availability_status": "On enquiry",
+      "notes": "India: quoted against the material and use named in your import permission. Not supplied for pyrolysis."
+    },
+    {
+      "category": "Metals",
+      "grade": "Aluminium UBC / Extrusion / Cast",
+      "default_packaging": "40ft HC",
+      "est_mt_per_40hc": null,
+      "indicative_range": "Request quote",
+      "currency": "GBP",
+      "supported_terms": [
+        "EXW",
+        "FCA",
+        "CPT",
+        "CIP",
+        "DAP",
+        "DPU",
+        "DDP",
+        "FAS",
+        "FOB",
+        "CFR",
+        "CIF"
+      ],
+      "corridors": [
+        "Worldwide, on enquiry",
+        "India, on enquiry"
+      ],
+      "availability_status": "On enquiry",
+      "notes": "Graded to ISRI descriptions. Price follows the LME, grade and cleanliness."
+    },
+    {
+      "category": "Metals",
+      "grade": "Copper / Brass Scrap",
+      "default_packaging": "40ft HC",
+      "est_mt_per_40hc": null,
+      "indicative_range": "Request quote",
+      "currency": "GBP",
+      "supported_terms": [
+        "EXW",
+        "FCA",
+        "CPT",
+        "CIP",
+        "DAP",
+        "DPU",
+        "DDP",
+        "FAS",
+        "FOB",
+        "CFR",
+        "CIF"
+      ],
+      "corridors": [
+        "Worldwide, on enquiry",
+        "India, on enquiry"
+      ],
+      "availability_status": "On enquiry",
+      "notes": "Price follows the LME, grade and cleanliness."
+    },
+    {
+      "category": "Metals",
+      "grade": "HMS / Steel Scrap",
+      "default_packaging": "40ft HC",
+      "est_mt_per_40hc": null,
+      "indicative_range": "Request quote",
+      "currency": "GBP",
+      "supported_terms": [
+        "EXW",
+        "FCA",
+        "CPT",
+        "CIP",
+        "DAP",
+        "DPU",
+        "DDP",
+        "FAS",
+        "FOB",
+        "CFR",
+        "CIF"
+      ],
+      "corridors": [
+        "Worldwide, on enquiry",
+        "India, on enquiry"
+      ],
+      "availability_status": "On enquiry",
+      "notes": "Loading weight depends on density and size."
+    }
+  ]
+}

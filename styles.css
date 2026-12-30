@@ -323,3 +323,67 @@ section>.wrap>.sec-head+.gnav{justify-content:center;}
 .split>img[src$="jpg"]{width:100%;height:auto;}
 .art-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius-lg);margin:0 0 30px;display:block;}
 @media(max-width:720px){.tyre-gal{grid-template-columns:1fr 1fr;grid-template-rows:auto;}.tyre-gal img:first-child{grid-row:auto;grid-column:1/-1;}}
+
+/* Export terms table (scrap-tyres.html) */
+.spec-wrap{overflow-x:auto;margin-top:34px;}
+.spec{width:100%;border-collapse:collapse;background:#fff;font-size:0.95rem;}
+.spec caption{text-align:left;font-weight:700;color:var(--ink);padding-bottom:10px;}
+.spec th,.spec td{text-align:left;padding:13px 16px;border:1px solid var(--border);vertical-align:top;}
+.spec th{background:var(--cream-2);color:var(--ink);width:28%;}
+
+/* Incoterms table and compliance boxes (scrap-tyres.html) */
+#shipping,#india,#india-quote{scroll-margin-top:90px;}
+.inco-filter{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;}
+.inco-filter[hidden]{display:none;}
+.inco-filter button{font-family:'Inter',sans-serif;font-size:0.9rem;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:12px 18px;cursor:pointer;}
+.inco-filter button:hover{border-color:var(--rust);}
+.inco-filter button[aria-pressed="true"]{background:var(--rust);border-color:var(--rust);color:#fff;}
+.inco-count{text-align:center;color:var(--muted);font-size:0.88rem;margin:12px 0 18px;min-height:1.4em;}
+.inco-wrap{overflow-x:auto;}
+.inco{width:100%;border-collapse:collapse;background:#fff;font-size:0.88rem;line-height:1.5;}
+.inco-cap{text-align:left;font-weight:700;color:var(--ink);padding-bottom:10px;}
+.inco th,.inco td{text-align:left;vertical-align:top;padding:12px;border:1px solid var(--border);}
+.inco thead th{background:var(--ink);color:#fff;font-size:0.82rem;}
+.inco tbody th{background:var(--cream-2);color:var(--ink);font-weight:500;min-width:140px;}
+.inco tbody th b{display:block;font-size:1.05rem;color:var(--rust-d);}
+.inco tbody th small{display:block;color:var(--muted);margin-top:4px;}
+.inco tr[hidden]{display:none;}
+.note-box{background:var(--cream-2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:26px 28px;margin-top:26px;}
+.note-box.warn{background:#fff;border:2px solid var(--rust);}
+.note-box h3{margin-bottom:10px;}
+.note-box p+p,.note-box ul+p{margin-top:12px;}
+.note-box ul{padding-left:20px;}
+.note-box li+li{margin-top:10px;}
+.note-box a{color:var(--rust-d);text-decoration:underline;}
+.note-box .src{font-size:0.85rem;color:var(--muted);}
+@media(max-width:860px){
+.inco,.inco tbody,.inco tr,.inco th,.inco td,.inco-cap{display:block;}
+.inco thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+.inco{background:none;}
+.inco tbody tr{border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;background:#fff;margin-bottom:14px;}
+.inco th,.inco td{border:0;border-bottom:1px solid var(--border);padding:11px 16px;}
+.inco td{display:grid;grid-template-columns:42% 1fr;gap:12px;}
+.inco td::before{content:attr(data-label);font-weight:600;color:var(--ink);}
+.inco td:last-child{border-bottom:0;}
+.note-box{padding:22px 20px;}
+}
+
+/* Quote form and grades table (scrap-tyres.html) */
+#grades{scroll-margin-top:90px;}
+.cform h3{margin-top:14px;}
+.form-field[hidden],.row[hidden],.note-box[hidden]{display:none!important;}
+.form-field .err{color:#b3261e;font-size:0.82rem;font-weight:600;}
+.form-field .err:empty{display:none;}
+.cform [aria-invalid="true"]{border-color:#b3261e;}
+.cform .note-box{margin-top:4px;}
+.cform .note-box h3{margin-top:0;}
+.note-box dl{display:grid;grid-template-columns:minmax(120px,34%) 1fr;gap:6px 16px;font-size:0.93rem;}
+.note-box dt{font-weight:600;color:var(--ink);}
+.qe-warn{border-top:1px solid var(--border);padding-top:10px;margin-top:12px;font-size:0.93rem;font-weight:600;color:#7a4a00;}
+.qe-status:empty{display:none;}
+.qe-status{padding:13px 16px;border-radius:var(--radius);font-weight:600;background:var(--cream);color:var(--rust-d);}
+.qe-status.bad{background:#fdecea;color:#8c1d18;}
+.cform .btn[disabled]{opacity:0.6;cursor:wait;}
+.rate-term{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:16px;font-size:0.9rem;font-weight:600;color:var(--ink);}
+.rate-term select{font:inherit;font-weight:500;padding:10px 12px;border:1px solid var(--border);border-radius:var(--radius);background:#fff;max-width:240px;}
+.rate-btn{font:inherit;font-weight:600;color:var(--rust-d);background:none;border:0;padding:4px 0;text-decoration:underline;cursor:pointer;text-align:left;}

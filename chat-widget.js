@@ -52,7 +52,7 @@
     { k: ["weigh", "weighed", "weighbridge", "weighbridge", "scales", "tonnage", "how heavy"],
       a: 'All material is weighed on <b>certified, calibrated scales</b> — or a public weighbridge for larger loads — and the weight is shown on your documentation, so it’s fully transparent. ' + CONTACT },
     { k: ["environment", "environmental", "recycle", "recycling", "sustainab", "what happens to", "carbon", "responsib", "reused", "circular", "eco"],
-      a: 'Everything we buy is processed and <b>recycled responsibly</b> through our India partner RA Recycle Service (ISO 9001:2015) and returned to industry as raw material — a genuine closed-loop, circular supply chain.' },
+      a: 'The scrap metal we buy is processed and <b>recycled responsibly</b> through our India partner RA Recycle Service (ISO 9001:2015) and returned to industry as raw material — a genuine closed-loop, circular supply chain.' },
     { k: ["stolen", "proof of ownership", "ownership", "legitimate", "theft", "where did it come from", "is it legal to sell"],
       a: 'We only buy metal from its <b>lawful owner</b> and record seller ID on every transaction, as the law requires. If you own the material or are authorised to sell it, you’re fine — just bring valid photo ID. ' + CONTACT },
     { k: ["how quick", "how fast", "how soon", "how long", "response time", "when can you come", "same day", "turnaround", "wait"],
