@@ -9,7 +9,7 @@
 html{scroll-behavior:smooth;}
 body{font-family:'Inter',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased;}
 a{color:var(--rust-d);text-decoration:none;}
-img{max-width:100%;display:block;}
+img{max-width:100%;height:auto;display:block;}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
 h1,h2,h3,h4,.serif{font-family:'Playfair Display',Georgia,serif;}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--rust);color:#fff;font-weight:600;font-size:0.92rem;padding:13px 26px;border-radius:var(--radius);transition:all var(--tr);border:1px solid var(--rust);cursor:pointer;letter-spacing:0.02em;font-family:'Inter';}
